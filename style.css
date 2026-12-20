@@ -1,0 +1,147 @@
+/* General website styling */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff0f5;
+    color: #5c2439;
+    text-align: center;
+}
+
+/* Welcome section */
+.welcome {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+h1 {
+    color: #e63970;
+    font-size: 42px;
+}
+
+h2 {
+    color: #e63970;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* Buttons */
+button, .button {
+    background: #e63970;
+    color: white;
+    border: none;
+    padding: 14px 24px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+    text-decoration: none;
+    display: inline-block;
+    margin: 10px;
+}
+
+button:hover, .button:hover {
+    background: #b91e50;
+    transform: scale(1.05);
+}
+
+/* Sections */
+section {
+    padding: 60px 20px;
+}
+
+/* Love letter */
+.letter-content {
+    background: white;
+    max-width: 500px;
+    margin: 25px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #e8b6c7;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Photo gallery */
+.gallery {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.gallery img {
+    width: 200px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px #dba5b7;
+}
+
+/* Valentine's question */
+.question-section {
+    background: #ffe0eb;
+    padding: 80px 20px;
+}
+
+/* Floating hearts */
+.hearts {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 10;
+}
+
+.heart {
+    position: absolute;
+    bottom: -30px;
+    animation: floatUp 6s linear forwards;
+}
+
+@keyframes floatUp {
+    from {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* Footer */
+footer {
+    padding: 25px;
+    background: #e63970;
+    color: white;
+}
+
+/* Mobile screens */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 30px;
+    }
+
+    .gallery img {
+        width: 80%;
+        height: 230px;
+    }
+}
